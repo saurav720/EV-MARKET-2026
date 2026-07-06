@@ -1,0 +1,207 @@
+EV Market Analysis Report
+Project Overview
+
+This dashboard analyzes the Electric Vehicle (EV) market by evaluating vehicle performance, pricing, battery technology, charging capabilities, customer satisfaction, safety ratings, annual sales, and market segmentation.
+
+The objective is to identify market trends, high-performing brands, and customer preferences to support strategic business decisions.
+
+📊 Dashboard 1: EV Brand Performance
+1. KPI Summary
+KPI	Value	Business Insight
+Customer Rating	3.57 / 5	Customer satisfaction is moderate, indicating room for improvement in user experience and after-sales service.
+Safety Rating	4.38 / 5	EV manufacturers are maintaining high safety standards, making safety a competitive advantage.
+Maximum Horsepower	1000 HP	The dataset includes several high-performance luxury EVs, showing strong innovation in the premium segment.
+Maximum Speed	200 mph	Premium EV brands continue competing on performance as well as sustainability.
+Minimum Acceleration	2.5 sec (0–60 mph)	Modern EVs offer exceptional acceleration, making performance a major selling point.
+2. Customer Rating by Brand
+Insight
+Porsche and Mercedes achieve the highest average customer ratings (~3.8).
+Most brands maintain ratings between 3.5–3.7, showing consistent customer satisfaction across the market.
+Rating differences are relatively small, indicating that customers evaluate EV brands similarly.
+Business Recommendation
+Brands with ratings below the market average should improve:
+Software experience
+Charging network support
+Customer service
+Warranty policies
+3. Average Charging Speed
+Insight
+Porsche leads with an average charging speed of approximately 279 kW.
+Honda, Volvo, Polestar, Mercedes, and Volkswagen follow behind.
+Fast charging has become an important competitive differentiator.
+Business Recommendation
+
+Manufacturers should invest in:
+
+Ultra-fast charging technology
+Battery optimization
+Charging infrastructure partnerships
+
+This reduces charging time and improves customer satisfaction.
+
+4. Market Segment Distribution
+Insight
+
+Premium vehicles account for the largest market share (35%), followed closely by Mid-range (34%).
+
+Luxury and Budget segments represent a significantly smaller portion of the market.
+
+Business Recommendation
+
+The Premium and Mid-range categories should remain the primary focus for manufacturers because they represent nearly 70% of the market.
+
+5. Drive Type Distribution
+Insight
+AWD is the most common drivetrain.
+RWD follows closely.
+FWD has the smallest share.
+Business Recommendation
+
+Manufacturers should continue expanding AWD options because customers increasingly prefer better traction and driving performance.
+
+6. Annual Sales Trend
+Insight
+
+Sales increased consistently from 2020 to 2025, reaching approximately 39 million units before declining sharply in 2026.
+
+Possible reasons include:
+
+Economic slowdown
+Supply chain disruption
+Dataset simulation
+Reduced consumer demand
+Business Recommendation
+
+Investigate:
+
+Inventory management
+Production planning
+Pricing strategies
+Market demand
+
+to understand the decline.
+
+🌍 Geographic Distribution
+Insight
+
+The dashboard indicates EV adoption across North America, Europe, and Asia.
+
+Business Recommendation
+
+Companies should prioritize expansion in regions with higher EV adoption while developing marketing campaigns for emerging markets.
+
+📊 Dashboard 2: EV Market Insights
+1. Overall KPIs
+KPI	Value
+Total Records	2000
+Average Price	$78.87K
+Average Driving Range	262 Miles
+Maximum Charging Speed	350 kW
+Total Annual Sales	259 Million Units
+Insight
+
+The dataset represents a broad EV market with a strong focus on mid-to-premium vehicles offering long driving ranges and fast charging capabilities.
+
+2. Average Driving Range by Brand
+Insight
+
+Honda records the highest average driving range.
+
+Porsche, Mercedes, Toyota, Rivian, Hyundai, Volvo, BYD, and Volkswagen follow closely.
+
+The difference between brands is relatively small, indicating increasing technological maturity across manufacturers.
+
+Business Recommendation
+
+Manufacturers should continue investing in battery efficiency rather than simply increasing battery size.
+
+3. Battery Capacity by Brand
+Insight
+
+Honda has the highest average battery capacity.
+
+Mercedes, Porsche, Toyota, Hyundai, Rivian, and Volkswagen maintain similar battery capacities.
+
+Business Recommendation
+
+Battery optimization should focus on improving energy density instead of only increasing battery size to reduce vehicle weight and production costs.
+
+4. Brand-wise Annual Sales
+Insight
+
+BYD dominates annual sales with approximately 50 million units.
+
+Volkswagen follows closely.
+
+Hyundai, Mercedes, Toyota, Rivian, and Porsche contribute significantly fewer sales.
+
+Business Recommendation
+
+Competitors should study BYD's:
+
+Pricing strategy
+Supply chain
+Production efficiency
+Global expansion model
+5. Year-wise Brand Performance
+Insight
+
+Average driving range remains relatively stable between 260–287 miles.
+
+Battery capacity fluctuates only slightly over time.
+
+This suggests that manufacturers are focusing on improving charging efficiency rather than dramatically increasing battery size.
+
+Business Recommendation
+
+Future innovation should prioritize:
+
+Faster charging
+Lower battery degradation
+Lower manufacturing cost
+
+instead of only extending driving range.
+
+Dataset-Level Insights
+Pricing
+
+Premium EVs command significantly higher prices due to:
+
+Larger battery packs
+Faster acceleration
+Higher horsepower
+Advanced technology
+Battery Capacity
+
+Higher battery capacity generally corresponds to:
+
+Longer driving range
+Higher vehicle price
+Greater charging requirements
+Charging Speed
+
+Fast charging capability is becoming one of the strongest competitive advantages among EV manufacturers.
+
+Performance
+
+High-end EVs achieve:
+
+0–60 mph acceleration in under 3 seconds
+Speeds up to 200 mph
+
+This demonstrates that electric vehicles now compete directly with high-performance sports cars.
+
+Safety
+
+Average safety ratings exceed 4 stars, indicating strong manufacturer investment in passenger protection and regulatory compliance.
+
+Customer Satisfaction
+
+Customer ratings average 3.57, noticeably lower than safety ratings.
+
+This suggests customer experience is influenced by factors beyond vehicle quality, such as:
+
+Charging availability
+Software usability
+Service network
+Maintenance experience
