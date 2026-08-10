@@ -163,6 +163,13 @@ Through this project, I gained hands-on experience in:
 Add dashboard screenshots here.
 
 
+## 📊 EV Market Insights Dashboard
+
+<p align="center">
+  <img src="images/dashboard%202.png" alt="EV Market Insights Dashboard" width="100%">
+</p>
+
+
 ## 📊 Dashboard Preview
 
 ![EV Brand Performance Dashboard](images/dashboard.png)
