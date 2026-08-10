@@ -162,6 +162,11 @@ Through this project, I gained hands-on experience in:
 
 Add dashboard screenshots here.
 
+
+## 📊 Dashboard Preview
+
+![EV Brand Performance Dashboard](images/dashboard.png)
+
 ---
 
 ## 👨‍💻 Author
