@@ -147,7 +147,7 @@ Through this project, I gained hands-on experience in:
 
 ---
 
-## 🛠 Tools & Technologies Used
+## pTools & Technologies Used
 
 - Microsoft Power BI
 - Microsoft Excel
@@ -158,19 +158,17 @@ Through this project, I gained hands-on experience in:
 
 ---
 
-## 📷 Dashboard Preview
+## Dashboard Preview
 
 Add dashboard screenshots here.
 
-
-## 📊 EV Market Insights Dashboard
+## EV Market Insights Dashboard
 
 <p align="center">
   <img src="images/dashboard%202.png" alt="EV Market Insights Dashboard" width="100%">
 </p>
 
-
-## 📊 Dashboard Preview
+## Dashboard Preview
 
 ![EV Brand Performance Dashboard](images/dashboard.png)
 
